@@ -1,0 +1,21 @@
+{
+  "name": "@r0computer/whisper-tiny-en",
+  "version": "1.0.0",
+  "description": "Small English speech-recognition model in ONNX format (quantized encoder and decoder, vocabulary and configs), for on-device voice input. Used by r0.",
+  "license": "MIT",
+  "files": [
+    "*.onnx",
+    "*.json",
+    "SHA256SUMS",
+    "LICENSE"
+  ],
+  "author": "r0 <dev@r0.computer>",
+  "homepage": "https://r0.computer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r0computer/r0-whisper-tiny-en.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
